@@ -1,3 +1,8 @@
+---
+title: 8086 Instruction Reference
+layout: instruction
+---
+
 # AAA - ASCII Adjust after Addition
 
 ## Description
